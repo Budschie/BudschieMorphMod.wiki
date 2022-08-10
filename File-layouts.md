@@ -2,8 +2,11 @@ This page contains information of the format of the different JSON files of this
 
 ---
 
-### Format for files in `morph_nbt`
+### `morph_nbt`:
+Test
 
-### Format for files in `configured_abilities`
+### `configured_abilities`:
+Test
 
-### Format for files in `morph_abilities`
+### `morph_abilities`:
+Test
