@@ -2,7 +2,7 @@ This page contains information of the format of the different JSON files of this
 
 ---
 
-## How to read file layouts:
+# How to read file layouts:
 * \<text in angle brackets\> is required.
 * \[text in square brackets\] is optional.
 * \(text in round brackets\) should be replaced according to the format inside these brackets.
@@ -11,8 +11,8 @@ Three dots after an element indicate a list.
 
 In the format descriptions, quotes are omitted for simplicity.
 
-### `morph_nbt`:
-Format:
+# `morph_nbt`
+## Format:
 ```
 {
     <entity_type>: (id of entity type, e.g. "minecraft:pig"),
@@ -22,8 +22,8 @@ Format:
 }
 ```
 
-Examples:
-* Wolf:
+## Examples:
+### Wolf
 ```json
 {
     "entity_type": "minecraft:wolf",
@@ -41,8 +41,8 @@ This solves the problem described above, we effectively told the game that it do
 
 ---
 
-### `configured_abilities`:
-Format:
+# `configured_abilities`
+## Format:
 ```
 {
     <ability>: (ability blueprint ID, e.g. "bmorph:shoot_projectile"),
@@ -53,8 +53,8 @@ Format:
 }
 ```
 
-Examples:
-* `bmorph:attack_range`:
+## Examples:
+### `bmorph:attack_range`
 ```json
 {
     "ability": "bmorph:attribute_modifier",
@@ -71,7 +71,7 @@ Examples:
 
 This particular configured ability multiplies the base value of the `forge:attack_range` attribute by 1.5. Its blueprint ability is `bmorph:attribute_modifier`.
 
-* `bmorph:flying`:
+### `bmorph:flying`
 ```json
 {
     "ability": "bmorph:flying",
