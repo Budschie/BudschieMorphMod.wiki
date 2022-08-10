@@ -87,5 +87,145 @@ This configured ability allows one to fly as if they were in creative mode, with
 
 ---
 
-### `morph_abilities`
-Test
+# `ability_groups`
+## Format
+```
+{
+    <abilities>: [ (ID of configured ability, e.g. "bmorph:egg_yeet")... ]
+}
+```
+
+## Examples
+### `#bmorph:fire_immunity`
+```json
+{
+    "abilities": [ "bmorph:no_fire_damage", "bmorph:no_flames" ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/ability_groups/fire_immunity.json)
+
+This ability group contains two abilities which, when combined, make the person having this ability immune to fire damage.
+
+### `#bmorph:normal_fish`
+```json
+{
+    "abilities":
+    [
+        "bmorph:water_breathing",
+        "bmorph:water_sanic",
+        "bmorph:air_suffocation"
+    ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/ability_groups/normal_fish.json)
+
+# `morph_abilities`
+## Format
+```
+{
+    [entity_type]: (ID of entity type or entity tag to which this ability belongs to, e.g. "minecraft:pig" or "#minecraft:skeletons"),
+    [ability_list_name]: (ID this ability list should have, only relevant if "entity_type" field of this JSON is not present),
+    [grant]: 
+    [
+        (ID of ability group or configured ability that this specific morph should posses as an ability)...
+    ],
+    [revoke]: 
+    [
+        (ID of ability group or configured ability that this specific morph will definitely not have as an ability)...
+    ]
+}
+```
+
+## Examples
+### `minecraft:bat`
+```json
+{
+    "entity_type": "minecraft:bat",
+    "grant":
+    [
+        "bmorph:flying",
+        "bmorph:night_vision"
+    ],
+    "revoke":
+    [
+
+    ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/morph_abilities/bat.json)
+
+A bat can fly and is able to see in the dark.
+
+### `minecraft:blaze`
+```json
+{
+    "entity_type": "minecraft:blaze",
+    "grant":
+    [
+        "bmorph:slow_flying",
+        "bmorph:fire_blaze",
+        "#bmorph:fire_immunity",
+        "bmorph:water_dislike"
+    ],
+    "revoke":
+    [
+
+    ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/blaze.json)
+
+A blaze can fly at a slower speed than a bat and it takes damage in water, but it is immune to fire and a blaze can shoot blaze projectiles.
+
+### `minecraft:zombie`
+```json
+{
+    "entity_type": "minecraft:zombie",
+    "grant":
+    [
+        "bmorph:burn_in_sun",
+        "bmorph:infect_villagers",
+        "bmorph:transformations/turn_to_drowned_as_zombie",
+        "bmorph:transformations/turn_to_husk_as_zombie",
+        "bmorph:water_breathing",
+        "bmorph:zombie_armor"
+    ],
+    "revoke":
+    [
+
+    ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/zombie.json)
+
+A zombie burns in the sun, is able to infect villagers and it may transform to a drowned when being submerged in water. It may also turn into a husk when the zombie is in a hot biome, the zombie has water breathing and it also has 2 armor points.
+
+### `minecraft:ender_dragon`
+```json
+{
+    "entity_type": "minecraft:ender_dragon",
+    "grant":
+    [
+        "bmorph:ender_dragon_flight",
+        "bmorph:no_fall_damage",
+        "#bmorph:fire_immunity",
+        "bmorph:extreme_yeet",
+        "bmorph:even_more_damage",
+        "bmorph:shoot_ender_dragon",
+        "bmorph:ender_dragon_bossbar",
+        "bmorph:ender_dragon_bossbar",
+        "bmorph:ender_dragon_enabled_visuals",
+        "bmorph:no_magic_damage",
+        "bmorph:extreme_reach",
+        "bmorph:extreme_attack_range",
+        "bmorph:disable_ender_dragon"
+    ],
+    "revoke":
+    [
+        
+    ]
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/ender_dragon.json)
+
+An ender dragon flies like an ender dragon might normally do (with the exception that you cannot pass through blocks). You also take no fall damage, are immune to fire, have the ability to catapult foes into the stratosphere, you get a damage boost, you can shoot ender dragon projectiles and you have a bossbar. You also take no magic damage, you have increased reach and attack range, you have an own bossbar and particles appear on spawning. The flip side is that you may only be an ender dragon for a limited amount of time.
