@@ -42,7 +42,48 @@ This solves the problem described above, we effectively told the game that it do
 ---
 
 ### `configured_abilities`:
-Test
+Format:
+```
+{
+    <ability>: (ability blueprint ID, e.g. "bmorph:shoot_projectile"),
+    [config]:
+    {
+        (further config data, contents depend on the ability blueprint ID)
+    }
+}
+```
+
+Examples:
+* `bmorph:attack_range`:
+```json
+{
+    "ability": "bmorph:attribute_modifier",
+    "config":
+    {
+        "attribute": "forge:attack_range",
+        "operation": "multiply_base",
+        "name": "Increased Reach",
+        "amount": 1.5
+    }
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/configured_abilities/attack_range.json)
+
+This particular configured ability multiplies the base value of the `forge:attack_range` attribute by 1.5. Its blueprint ability is `bmorph:attribute_modifier`.
+
+* `bmorph:flying`:
+```json
+{
+    "ability": "bmorph:flying",
+    "config":
+    {
+        "flying_speed": 0.0225
+    }
+}
+```
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/configured_abilities/flying.json)
+
+This configured ability allows one to fly as if they were in creative mode, with the exception being that the flight speed is at a much slower 0.0225.
 
 ---
 
