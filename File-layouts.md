@@ -12,7 +12,7 @@ Three dots after an element indicate a list.
 In the format descriptions, quotes are omitted for simplicity.
 
 # `morph_nbt`
-## Format:
+## Format
 ```
 {
     <entity_type>: (id of entity type, e.g. "minecraft:pig"),
@@ -22,7 +22,7 @@ In the format descriptions, quotes are omitted for simplicity.
 }
 ```
 
-## Examples:
+## Examples
 ### Wolf
 ```json
 {
@@ -42,7 +42,7 @@ This solves the problem described above, we effectively told the game that it do
 ---
 
 # `configured_abilities`
-## Format:
+## Format
 ```
 {
     <ability>: (ability blueprint ID, e.g. "bmorph:shoot_projectile"),
@@ -53,7 +53,7 @@ This solves the problem described above, we effectively told the game that it do
 }
 ```
 
-## Examples:
+## Examples
 ### `bmorph:attack_range`
 ```json
 {
@@ -87,5 +87,5 @@ This configured ability allows one to fly as if they were in creative mode, with
 
 ---
 
-### `morph_abilities`:
+### `morph_abilities`
 Test
