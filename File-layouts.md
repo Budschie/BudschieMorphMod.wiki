@@ -173,7 +173,7 @@ A bat can fly and is able to see in the dark.
     ]
 }
 ```
-[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/blaze.json)
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/morph_abilities/blaze.json)
 
 A blaze can fly at a slower speed than a bat and it takes damage in water, but it is immune to fire and a blaze can shoot blaze projectiles.
 
@@ -196,7 +196,7 @@ A blaze can fly at a slower speed than a bat and it takes damage in water, but i
     ]
 }
 ```
-[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/zombie.json)
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/morph_abilities/zombie.json)
 
 A zombie burns in the sun, is able to infect villagers and it may transform to a drowned when being submerged in water. It may also turn into a husk when the zombie is in a hot biome, the zombie has water breathing and it also has 2 armor points.
 
@@ -226,6 +226,6 @@ A zombie burns in the sun, is able to infect villagers and it may transform to a
     ]
 }
 ```
-[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/ender_dragon.json)
+[Source](https://github.com/Budschie/BudschieMorphMod/blob/1.18.x/src/main/resources/data/bmorph/morph_abilities/ender_dragon.json)
 
 An ender dragon flies like an ender dragon might normally do (with the exception that you cannot pass through blocks). You also take no fall damage, are immune to fire, have the ability to catapult foes into the stratosphere, you get a damage boost, you can shoot ender dragon projectiles and you have a bossbar. You also take no magic damage, you have increased reach and attack range, you have an own bossbar and particles appear on spawning. The flip side is that you may only be an ender dragon for a limited amount of time.
